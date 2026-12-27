@@ -254,8 +254,8 @@ The full detection/response/persistence/test matrix is in
 
 ## Limitations and next steps
 
-- Single bridge instance; there is no leader election or multi-instance
-  partitioning of the ingest consumer in this build.
+- Single bridge instance; I have not added leader election or multi-instance
+  partitioning of the ingest consumer.
 - Bots are simulated. The scheduler and state machine are real, but no robot
   protocol, safety interlock, or fleet telemetry adapter is included.
 - No multi-tenant authentication/authorization on REST or NATS; run it inside a
